@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regestration form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <form action= >
+        <h1>Prepare to your next trip with me...</h1>
+        <p>please take a moment to get in touch, i will get back shourtly</p>
+        
+  <fieldset id="the-name">
+    <legend>Name</legend>
+
+    <label>Name:</label>
+    <input type="text">
+    </fieldset>
+
+     
+  <fieldset id="the-email">
+    <legend>Email</legend>
+    <label>Email:</label>
+    <input type="email">
+  </fieldset>
+
+  <fieldset id="the-phone">
+    <legend>Phone</legend>
+    <label>Phone:</label>
+    <input type="tel">
+  </fieldset>
+
+  <form>
+  <fieldset id="the-password">
+    <legend>Password</legend>
+    <label>Password:</label>
+    <input type="password">
+  <span class="eye" onclick="showPass()">👁️</span>
+  </fieldset>
+
+<script src="style.js"></script>
+   
+
+   <div>
+    <label for="gender">Gender</label>
+    <div class="male">
+        <input type="radio" name="gender" id="male" value="male">
+        <label class="inline-input" form="male"required >Male</label>
+    </div>
+
+    
+    <div class="females">
+        <input type="radio" name="gender" id="female" value="female">
+        <label class="inline-input" form="female"required>Female</label>
+    </div>
+
+   </div>
+
+   <div>
+   <label for="date">Arriving Date</label>
+   <input type="date" id="date" name="Date">
+   </div>
+
+    <div>
+   <label for="date">Departure Date</label>
+   <input type="date" id="date" name="Date">
+   </div>
+
+   <div>
+    <label for="file">Passport</label>
+    <input type="file" id="file" name="file"required >
+   </div>
+
+    <div>
+    <label for="cities">Where do you like to travel?</label>
+    <select name="cities" id="cities">
+        <option value="">Choose one</option>
+        <option value="Cairo (Capital)">Cairo (Capital)</option>
+        <option value="Giza">Giza</option>
+        <option value="Alexandria">Alexandria</option>
+        <option value="Qalyubia">Qalyubia</option>
+        <option value="Menoufia">Menoufia</option>
+        <option value="Sharqia">Sharqia</option>
+        <option value="Gharbia">Gharbia</option>
+        <option value="Dakahlia">Dakahlia</option>
+        <option value="Beheira">Beheira</option>
+        <option value="Kafr El Sheikh">Kafr El Sheikh</option>
+        <option value="Damietta">Damietta</option>
+        <option value="Port Said">Port Said</option>
+        <option value="Ismailia">Ismailia</option>
+        <option value="Suez">Suez</option>
+        <option value="Matrouh">Matrouh</option>
+        <option value="South Sinai">South Sinai</option>
+        <option value="North Sinai">North Sinai</option>
+        <option value="Fayoum">Fayoum</option>
+        <option value="Beni Suef">Beni Suef</option>
+        <option value="Minya">Minya</option>
+        <option value="Assiut">Assiut</option>
+        <option value="Sohag">Sohag</option>
+        <option value="Qena">Qena</option>
+        <option value="Luxor">Luxor</option>
+        <option value="Aswan">Aswan</option>
+        <option value="Red Sea">Red Sea</option>
+        <option value="New Valley">New Valley</option>
+
+    </select>
+   </div>
+
+   <div>
+    <label for="">Please check on the box that you need</label>
+    <div>
+        <input type="checkbox" id="Airline-Tickets" name="Airline-Tickets">
+        <label for="Airline-Tickets" class="inline-label">Airline Tickets</label>
+    </div>
+
+    <div>
+        <input type="checkbox" id="Hotel-Accomadaton" name="Hotel-Accomadaton">
+        <label for="Hotel-Accomadaton" class="inline-label">Hotel Accomadaton</label>
+    </div>
+
+    <div>
+        <input type="checkbox" id="Rental-Car" name="Rental-Car">
+        <label for="Rental-Car" class="inline-label">Rental Car</label>
+    </div>
+
+   <input type="submit" value="submit">
+   <input type="reset" value="reset">
+ 
+    </form>
+    
+</body>
+</html>

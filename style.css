@@ -1,0 +1,81 @@
+html{
+    background-image: url("background.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+body{
+    background-color: rgba(255, 255, 255,0.7) !important;
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    font-family: 'raleway';
+    padding: 20px;
+    border-radius: 10px q;
+    background-color: transparent;
+}
+h1,p{
+    text-align: center;
+    margin: auto;
+}
+label{
+    display: block;
+    margin: 1em;
+}
+input,select{
+    display: block;
+    width: 100%;
+    font-size: 20px;
+    padding: 0.3;
+    background-color: #fbfbfb;
+    border: solid 1px #ccc;
+    resize: vertical;
+    border-radius: 10px;
+}
+input [type=checkbox],input [type=radio]{
+    display: inline;
+    width: 10px;
+}
+.inline-label{
+    display: inline;
+    width: 10px;
+}
+option{
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255,);
+}
+select{
+    color: indigo;
+}
+
+.eye {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  padding-top: 560px;
+  padding-right: 250px;
+}
+#the-name{
+    margin-top: 10px ;
+    margin-bottom:10px ;
+}
+
+#the-phone{
+     margin-top: 10px ;
+    margin-bottom:10px ;
+}
+
+#the-email{
+     margin-top: 10px ;
+    margin-bottom:10px ;
+}
+
+#the-password{
+     margin-top: 10px ;
+    margin-bottom:10px ;
+}
+
+
